@@ -2,7 +2,7 @@
 
 Export 3D views from many Revit models to Navisworks NWC files, from one window, without opening Revit yourself.
 
-**[Download the latest version](../../releases/latest)**
+**[Download NWC Exporter 2.1.1 (zip)](https://github.com/AhmedNazih780/nwc-exporter/raw/main/download/NwcExporter-2.1.1.zip)**
 
 ![NWC Exporter with a list of models on the left, their 3D views in the middle and export settings on the right](screenshot.png)
 
@@ -23,11 +23,13 @@ Export 3D views from many Revit models to Navisworks NWC files, from one window,
 
 ## Install
 
-1. Download the zip from the [latest release](../../releases/latest).
+1. Download [NwcExporter-2.1.1.zip](https://github.com/AhmedNazih780/nwc-exporter/raw/main/download/NwcExporter-2.1.1.zip).
 2. Right-click the zip, choose **Properties**, and tick **Unblock** if it is there.
 3. Extract the whole zip and run `install.bat`. No administrator rights are needed.
 
 Windows may warn you because the files are not digitally signed. The full source code is in the [source](source) folder, here and inside the zip.
+
+SHA-256 of the zip: `40f679baab97970cc7b9347d35f81e2449f25fa1c8801c11c624815eb428381c`
 
 ## Use
 
