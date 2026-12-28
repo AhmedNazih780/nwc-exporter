@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <RevitYear Condition="'$(RevitYear)' == ''">2025</RevitYear>
+    <!-- Separate folder per year: each one targets a different framework. -->
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)obj/$(RevitYear)/</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

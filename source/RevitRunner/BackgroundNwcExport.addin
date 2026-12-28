@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Background NWC Export</Name>
+    <Assembly>BackgroundNwcExport\BackgroundNwcExport.dll</Assembly>
+    <AddInId>6E0F2B0C-5D0B-4C7E-9B57-3A1C2F7D8E41</AddInId>
+    <FullClassName>BackgroundNwcExport.App</FullClassName>
+    <VendorId>BNWC</VendorId>
+    <VendorDescription>Background NWC Export</VendorDescription>
+  </AddIn>
+</RevitAddIns>
